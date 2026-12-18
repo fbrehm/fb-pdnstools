@@ -307,7 +307,8 @@ class PowerDNSServer(BasePdnsRequestableObject):
 
         if "version" in json_response:
             self._server_version = to_str(json_response["version"])
-            LOG.info(_("PowerDNS server version {!r}.").format(self.server_version))
+            LOG.info(_("PowerDNS server version {}.").format(
+                self.colored(self.server_version, ["bold", "cyan"])))
             return self.server_version
         LOG.error(_("Did not found version info in server info:") + "\n" + pp(json_response))
         return None

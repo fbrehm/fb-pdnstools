@@ -13,7 +13,7 @@ from __future__ import absolute_import
 import re
 from pathlib import PosixPath
 
-__version__ = "1.2.0"
+__version__ = "2.0.2"
 
 # This library name will be used as a part of the user agent in HTTP(S) requests
 LIBRARY_NAME = "fb-pdns-api-client"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fb_pdnstools 1.2.0\n"
 "Report-Msgid-Bugs-To: frank.brehm@pixelpark.com\n"
-"POT-Creation-Date: 2026-10-29 12:06+0100\n"
+"POT-Creation-Date: 2026-10-29 15:39+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <frank.brehm@pixelpark.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -22,7 +22,7 @@ msgid "Exploring all from API root ..."
 msgstr ""
 
 #: src/fb_pdnstools/api/__init__.py:138 src/fb_pdnstools/api/__init__.py:166
-#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:323
+#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:324
 msgid "Got a response:"
 msgstr ""
 
@@ -102,44 +102,44 @@ msgstr ""
 
 #: src/fb_pdnstools/api/server.py:310
 #, python-brace-format
-msgid "PowerDNS server version {!r}."
+msgid "PowerDNS server version {}."
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:312
+#: src/fb_pdnstools/api/server.py:313
 msgid "Did not found version info in server info:"
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:318
+#: src/fb_pdnstools/api/server.py:319
 msgid "Trying to get all zones from PDNS API ..."
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:348
+#: src/fb_pdnstools/api/server.py:349
 #, python-brace-format
 msgid "Found a zone."
 msgid_plural "Found {n} zones."
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/fb_pdnstools/api/server.py:353 src/fb_pdnstools/api/server.py:355
+#: src/fb_pdnstools/api/server.py:354 src/fb_pdnstools/api/server.py:356
 msgid "Zones:"
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:371
+#: src/fb_pdnstools/api/server.py:372
 #, python-brace-format
 msgid "Searching an appropriate zone for item {i!r} - FQDN {f!r} ..."
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:379 src/fb_pdnstools/api/server.py:413
+#: src/fb_pdnstools/api/server.py:380 src/fb_pdnstools/api/server.py:414
 #, python-brace-format
 msgid "Search pattern: {}"
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:386 src/fb_pdnstools/api/server.py:421
+#: src/fb_pdnstools/api/server.py:387 src/fb_pdnstools/api/server.py:422
 #, python-brace-format
 msgid "Search pattern Unicode: {}"
 msgstr ""
 
-#: src/fb_pdnstools/api/server.py:404
+#: src/fb_pdnstools/api/server.py:405
 #, python-brace-format
 msgid "Searching all appropriate zones for item {i!r} - FQDN {f!r} ..."
 msgstr ""

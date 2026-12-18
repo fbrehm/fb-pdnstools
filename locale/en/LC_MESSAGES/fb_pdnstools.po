@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fb_pdnstools 1.2.0\n"
 "Report-Msgid-Bugs-To: frank.brehm@pixelpark.com\n"
-"POT-Creation-Date: 2026-10-29 12:06+0100\n"
+"POT-Creation-Date: 2026-10-29 15:39+0100\n"
 "PO-Revision-Date: 2026-10-29 12:15+0100\n"
 "Last-Translator: Frank Brehm <frank.brehm@pixelpark.com>\n"
 "Language: en\n"
@@ -23,7 +23,7 @@ msgid "Exploring all from API root ..."
 msgstr "Exploring all from API root …"
 
 #: src/fb_pdnstools/api/__init__.py:138 src/fb_pdnstools/api/__init__.py:166
-#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:323
+#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:324
 msgid "Got a response:"
 msgstr "Got a response:"
 
@@ -103,44 +103,44 @@ msgstr "Could not found server info."
 
 #: src/fb_pdnstools/api/server.py:310
 #, python-brace-format
-msgid "PowerDNS server version {!r}."
-msgstr "PowerDNS server version {!r}."
+msgid "PowerDNS server version {}."
+msgstr "PowerDNS server version {}."
 
-#: src/fb_pdnstools/api/server.py:312
+#: src/fb_pdnstools/api/server.py:313
 msgid "Did not found version info in server info:"
 msgstr "Did not found version info in server info:"
 
-#: src/fb_pdnstools/api/server.py:318
+#: src/fb_pdnstools/api/server.py:319
 msgid "Trying to get all zones from PDNS API ..."
 msgstr "Trying to get all zones from PDNS API …"
 
-#: src/fb_pdnstools/api/server.py:348
+#: src/fb_pdnstools/api/server.py:349
 #, python-brace-format
 msgid "Found a zone."
 msgid_plural "Found {n} zones."
 msgstr[0] "Found a zone."
 msgstr[1] "Found {n} zones."
 
-#: src/fb_pdnstools/api/server.py:353 src/fb_pdnstools/api/server.py:355
+#: src/fb_pdnstools/api/server.py:354 src/fb_pdnstools/api/server.py:356
 msgid "Zones:"
 msgstr "Zones:"
 
-#: src/fb_pdnstools/api/server.py:371
+#: src/fb_pdnstools/api/server.py:372
 #, python-brace-format
 msgid "Searching an appropriate zone for item {i!r} - FQDN {f!r} ..."
 msgstr "Searching an appropriate zone for item {i!r} - FQDN {f!r} …"
 
-#: src/fb_pdnstools/api/server.py:379 src/fb_pdnstools/api/server.py:413
+#: src/fb_pdnstools/api/server.py:380 src/fb_pdnstools/api/server.py:414
 #, python-brace-format
 msgid "Search pattern: {}"
 msgstr "Search pattern: {}"
 
-#: src/fb_pdnstools/api/server.py:386 src/fb_pdnstools/api/server.py:421
+#: src/fb_pdnstools/api/server.py:387 src/fb_pdnstools/api/server.py:422
 #, python-brace-format
 msgid "Search pattern Unicode: {}"
 msgstr "Search pattern Unicode: {}"
 
-#: src/fb_pdnstools/api/server.py:404
+#: src/fb_pdnstools/api/server.py:405
 #, python-brace-format
 msgid "Searching all appropriate zones for item {i!r} - FQDN {f!r} ..."
 msgstr "Searching all appropriate zones for item {i!r} - FQDN {f!r} …"
@@ -856,9 +856,9 @@ msgstr "Trying to read PowerDNS configuration …"
 msgid "Evaluating config section {!r}:"
 msgstr "Evaluating config section {!r}:"
 
+# | msgid "The upper limit of an IntegerField must be greater or equal to its lower_limit."
 #: src/fb_pdnstools/descriptors.py:68 src/fb_pdnstools/descriptors.py:153
 #, python-brace-format
-#| msgid "The upper limit of an IntegerField must be greater or equal to its lower_limit."
 msgid "The upper limit of an {} must be greater or equal to its lower_limit."
 msgstr "The upper limit of an {} must be greater or equal to its lower_limit."
 
@@ -881,15 +881,15 @@ msgstr "Invalid value {{v}} of attribute {a}, must be less or equal to {m}."
 msgid "The attribute {a!r} must not be None."
 msgstr "The attribute {a!r} must not be None."
 
+# | msgid "Invalid value {{v}} of attribute {a}, must be greater or equal to {m}."
 #: src/fb_pdnstools/descriptors.py:163
 #, python-brace-format
-#| msgid "Invalid value {{v}} of attribute {a}, must be greater or equal to {m}."
 msgid "Invalid value {{v}} of attribute {a}, must be greater to {m}."
 msgstr "Invalid value {{v}} of attribute {a}, must be greater to {m}."
 
+# | msgid "Invalid value {{v}} of attribute {a}, must be less or equal to {m}."
 #: src/fb_pdnstools/descriptors.py:174
 #, python-brace-format
-#| msgid "Invalid value {{v}} of attribute {a}, must be less or equal to {m}."
 msgid "Invalid value {{v}} of attribute {a}, must be less to {m}."
 msgstr "Invalid value {{v}} of attribute {a}, must be less to {m}."
 

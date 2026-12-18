@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fb_pdnstools 1.2.0\n"
 "Report-Msgid-Bugs-To: frank.brehm@pixelpark.com\n"
-"POT-Creation-Date: 2026-10-29 12:06+0100\n"
+"POT-Creation-Date: 2026-10-29 15:39+0100\n"
 "PO-Revision-Date: 2026-10-29 12:30+0100\n"
 "Last-Translator: Frank Brehm <frank.brehm@pixelpark.com>\n"
 "Language: de\n"
@@ -23,7 +23,7 @@ msgid "Exploring all from API root ..."
 msgstr "Erforsche alles aus der API-Root …"
 
 #: src/fb_pdnstools/api/__init__.py:138 src/fb_pdnstools/api/__init__.py:166
-#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:323
+#: src/fb_pdnstools/api/server.py:306 src/fb_pdnstools/api/server.py:324
 msgid "Got a response:"
 msgstr "Erhielt eine Antwort:"
 
@@ -103,44 +103,44 @@ msgstr "Konnte Serverinformationen nicht finden."
 
 #: src/fb_pdnstools/api/server.py:310
 #, python-brace-format
-msgid "PowerDNS server version {!r}."
-msgstr "Version des PowerDNS-Servers {!r}."
+msgid "PowerDNS server version {}."
+msgstr "Version des PowerDNS-Servers {}."
 
-#: src/fb_pdnstools/api/server.py:312
+#: src/fb_pdnstools/api/server.py:313
 msgid "Did not found version info in server info:"
 msgstr "Keine Version in den Serverinformationen gefunden:"
 
-#: src/fb_pdnstools/api/server.py:318
+#: src/fb_pdnstools/api/server.py:319
 msgid "Trying to get all zones from PDNS API ..."
 msgstr "Versuche alle Zonen der PDNS-API zu erhalten …"
 
-#: src/fb_pdnstools/api/server.py:348
+#: src/fb_pdnstools/api/server.py:349
 #, python-brace-format
 msgid "Found a zone."
 msgid_plural "Found {n} zones."
 msgstr[0] "Fand eine Zone."
 msgstr[1] "Fand {n} Zonen."
 
-#: src/fb_pdnstools/api/server.py:353 src/fb_pdnstools/api/server.py:355
+#: src/fb_pdnstools/api/server.py:354 src/fb_pdnstools/api/server.py:356
 msgid "Zones:"
 msgstr "Zonen:"
 
-#: src/fb_pdnstools/api/server.py:371
+#: src/fb_pdnstools/api/server.py:372
 #, python-brace-format
 msgid "Searching an appropriate zone for item {i!r} - FQDN {f!r} ..."
 msgstr "Suche eine entsprechende Zone für Eintrag {i!r} - FQDN {f!r} …"
 
-#: src/fb_pdnstools/api/server.py:379 src/fb_pdnstools/api/server.py:413
+#: src/fb_pdnstools/api/server.py:380 src/fb_pdnstools/api/server.py:414
 #, python-brace-format
 msgid "Search pattern: {}"
 msgstr "Suchmuster: {}"
 
-#: src/fb_pdnstools/api/server.py:386 src/fb_pdnstools/api/server.py:421
+#: src/fb_pdnstools/api/server.py:387 src/fb_pdnstools/api/server.py:422
 #, python-brace-format
 msgid "Search pattern Unicode: {}"
 msgstr "Suchmuster Unicode: {}"
 
-#: src/fb_pdnstools/api/server.py:404
+#: src/fb_pdnstools/api/server.py:405
 #, python-brace-format
 msgid "Searching all appropriate zones for item {i!r} - FQDN {f!r} ..."
 msgstr "Suche alle entsprechenden Zonen für Eintrag {i!r} - FQDN {f!r} …"
@@ -869,9 +869,9 @@ msgstr "Versuche die PowerDNS-Konfiguration zu lesen …"
 msgid "Evaluating config section {!r}:"
 msgstr "Werte Konfigurations-Abschnitt {!r} aus:"
 
+# | msgid "The upper limit of an IntegerField must be greater or equal to its lower_limit."
 #: src/fb_pdnstools/descriptors.py:68 src/fb_pdnstools/descriptors.py:153
 #, python-brace-format
-#| msgid "The upper limit of an IntegerField must be greater or equal to its lower_limit."
 msgid "The upper limit of an {} must be greater or equal to its lower_limit."
 msgstr "Die obere Grenze eines {} muss größer oder gleich seiner unteren Grenze sein."
 
@@ -894,15 +894,15 @@ msgstr "Ungültiger Wert {{v}} des Attributs {a}, er muss kleiner oder gleich {m
 msgid "The attribute {a!r} must not be None."
 msgstr "Das Attribut {a!r} darf nicht None sein."
 
+# | msgid "Invalid value {{v}} of attribute {a}, must be greater or equal to {m}."
 #: src/fb_pdnstools/descriptors.py:163
 #, python-brace-format
-#| msgid "Invalid value {{v}} of attribute {a}, must be greater or equal to {m}."
 msgid "Invalid value {{v}} of attribute {a}, must be greater to {m}."
 msgstr "Ungültiger Wert {{v}} des Attributs {a}, er muss größer als {m} sein."
 
+# | msgid "Invalid value {{v}} of attribute {a}, must be less or equal to {m}."
 #: src/fb_pdnstools/descriptors.py:174
 #, python-brace-format
-#| msgid "Invalid value {{v}} of attribute {a}, must be less or equal to {m}."
 msgid "Invalid value {{v}} of attribute {a}, must be less to {m}."
 msgstr "Ungültiger Wert {{v}} des Attributs {a}, er muss kleiner als {m} sein."
 
@@ -920,7 +920,7 @@ msgstr "Das Attribut {a!r} muss ein absoluter Pfad sein, gegeben wurde {p!r}."
 #, python-brace-format
 msgid "The properties {lc!r} and {uc!r} of attribute {a!r} must not be set to {w} at the same time."
 msgstr ""
-"Die Eigenschaften {lc!r} und {uc!r} des Attributs {a!r} dürfen nicht zugleich aud {w} gesetzt "
+"Die Eigenschaften {lc!r} und {uc!r} des Attributs {a!r} dürfen nicht zugleich auf {w} gesetzt "
 "werden."
 
 #: src/fb_pdnstools/descriptors.py:409 src/fb_pdnstools/descriptors.py:453
