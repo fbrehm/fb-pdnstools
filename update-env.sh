@@ -27,7 +27,7 @@ cd "${BASE_DIR}"
 BASE_DIR=$( readlink -f . )
 MAN_PARENT_DIR="data/share/man"
 
-declare -a VALID_PY_VERSIONS=("3.13" "3.12" "3.11" "3.10" "3.9")
+declare -a VALID_PY_VERSIONS=("3.15" "3.14" "3.13" "3.12" "3.10" "3.9")
 VENV='.venv'
 
 PIP_OPTIONS=
@@ -122,6 +122,7 @@ info() {
 }
 
 #------------------------------------------------------------------------------
+# shellcheck disable=SC2329  # Don't warn about unused functions
 warn() {
     if [[ "${VERBOSE}" == "y" ]] ; then
         echo -e " ${YELLOW}*${NORMAL} [$(my_date)] [${BASENAME}:${YELLOW}WARN${NORMAL}] : $*" >&2
@@ -341,6 +342,7 @@ init_venv() {
 }
 
 #------------------------------------------------------------------------------
+# shellcheck disable=SC2329  # Don't warn about unused functions
 cleanup_awk_scripts() {
 
     debug "Cleaning up AWK scripts ..."
